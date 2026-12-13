@@ -1,0 +1,170 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/tnt-sports-premium4090.logowik.com.webp" group-title="",TNT SPORTS
+https://anden26.ddns.net/live/stream.m3u8
+#EXTINF:-1,TNT SPORTS 2
+https://anden92.ddns.net/live/stream.m3u8
+#EXTINF:-1,ESPN PREMIUM
+https://serviciosatv78.ddns.net/live/stream.m3u8
+#EXTINF:-1,ESPN PREMIUM 2
+http://andtv10.ddns.net/live/stream.m3u8
+#EXTINF:-1,PARTIDOS BOCA O RIVER
+https://anden92.ddns.net/live/stream.m3u8
+#EXTINF:-1,FM TOTORAL
+https://radioinformaticarem.com.ar:8000/streamaac
+#EXTINF:-1,CAROYA FM
+https://stm2.livecastradio.com:27319/;
+#EXTINF:-1,FM GENTE
+https://srv10.streamingradio.ar/8396/stream
+#EXTINF:-1,MAS RADIO
+https://sonicpanel.hostradios.com/4250/stream
+#EXTINF:-1,MAGIC KIDS
+https://183.bozztv.com/giatv/giatv-magicplus/magicplus/chunks.m3u8
+#EXTINF:-1,MAGIC KIDZ
+https://kali.vdopanel.com:3074/stream/play.m3u8
+#EXTINF:-1,MAGIC KIDS TV RADIO
+https://backend.anii.io/api/a/argentina.republicahosting.com:8197/stream
+#EXTINF:-1,EL MAGIC TV
+https://kali.vdopanel.com:3140/stream/play.m3u8
+#EXTINF:-1,MAGICTV 2
+https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+#EXTINF:-1,RETRO MAGICO
+https://lbgo.bozztv.com/ssh101/ssh101/retromagicocnl/chunks.m3u8?lb_backend_hint=7
+#EXTINF:-1,RETRO MAGICO GIATV
+https://183.bozztv.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
+#EXTINF:-1,JAPANMOTION
+https://tv.japanmotion.com/iptv/channel/1.m3u8?mode=segmenter
+#EXTINF:-1,LOCOMOTION
+https://live20.bozztv.com/giatvplayout7/giatv-210075/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,LOCOMOTION 2
+http://146.19.49.197:81/live/loco_mid/index.m3u8
+#EXTINF:-1,LOCOMOTION 3
+https://live20.bozztv.com/akamaissh101/ssh101/myevent2025/chunks.m3u8
+#EXTINF:-1,RETROX RV CARTOON
+https://lbgo.bozztv.com/ssh101/ssh101/erenay/playlist.m3u8
+#EXTINF:-1,RETRO TOONS
+https://live20.bozztv.com/akamaissh101/ssh101/retrotoons/playlist.m3u8
+#EXTINF:-1,ANIME XTV
+http://146.19.49.197:81/live/animextv_hi/index.m3u8
+#EXTINF:-1,MAX ANIME
+https://cdnlive.klicgo.net/maxanime/live/chunklist_w678731897_DVR.m3u8
+#EXTINF:-1,ENERGEEK FAN
+https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026
+#EXTINF:-1,ENERGEEK RETRO
+https://backend.energeek.cl/webtv/egretroweb/index.m3u8?token=D3m0M3UCLWeb
+#EXTINF:-1,ENERGEEK RETRO2
+https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
+#EXTINF:-1,TELEANIMEMANIA
+https://live20.bozztv.com/giatvplayout7/giatv-210634/playlist.m3u8
+#EXTINF:-1,POKEMON
+https://live20.bozztv.com/giatvplayout7/giatv-211854/playlist.m3u8
+#EXTINF:-1,GOKU TV
+https://live20.bozztv.com/giatv/giatv-dball/dball/playlist.m3u8
+#EXTINF:-1,DBZ SUPER
+https://lbgo.bozztv.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
+#EXTINF:-1,DRAGONBALL 24/7
+https://lbgo.bozztv.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
+#EXTINF:-1,LOS CUENTOS DE LA KRIPTA
+https://live20.bozztv.com/giatvplayout7/giatv-210858/playlist.m3u8
+#EXTINF:-1,SPIDERMAN
+https://live20.bozztv.com/giatvplayout7/giatv-210702/playlist.m3u8
+#EXTINF:-1,X-MEN
+https://live20.bozztv.com/giatvplayout7/giatv-210703/playlist.m3u8
+#EXTINF:-1,CN CITY
+https://envivo.cncity.live/hls/envivo.m3u8
+#EXTINF:-1,ADULT SWIMM
+http://181.118.156.46:8000/play/a05t/index.m3u8
+#EXTINF:-1,GOGOPLAY
+https://giatv.bozztv.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8
+#EXTINF:-1,DM KIDS TV
+https://cdn-origin.smartplay.pe/soultv-dmkidstv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,EL CHAVO DEL 8 24/7
+https://live20.bozztv.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.m3u8
+#EXTINF:-1,EL CHAVO
+https://live20.bozztv.com/giatvplayout7/giatv-208870/playlist.m3u8
+#EXTINF:-1,DR HOUSE 24/7
+https://live20.bozztv.com/giatvplayout7/giatv-211979/playlist.m3u8
+#EXTINF:-1,TELERED RETRO
+https://k20.usastreams.com:8081/telered/tracks-v1a1/mono.m3u8
+#EXTINF:-1,RETRO PALMARES
+https://live20.bozztv.com/akamaissh101/ssh101/tvretropalm2020/chunks.m3u8
+#EXTINF:-1,STV SERIES
+https://lstv.duckdns.org:449/hls/stv.m3u8
+#EXTINF:-1,BEST CLASICOS
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+#EXTINF:-1,21 HD PELIS
+https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
+#EXTINF:-1,+CINE CLASSIC
+http://190.102.242.130:25461/cineclasiipowe/12345/143
+#EXTINF:-1,CIUDAD MAGICA
+https://tuvideoonline.com.ar:3145/live/grupocitylive.m3u8
+#EXTINF:-1,PANTALLA CLASICA
+https://live20.bozztv.com/akamaissh101/ssh101/pantallaclasics/playlist.m3u8
+#EXTINF:-1,RETRO TV
+https://live20.bozztv.com/akamaissh101/ssh101/retrotvcr2025/playlist.m3u8
+#EXTINF:-1,DREIKO TV
+https://cloudvideo.servers10.com:8081/8020/index.m3u8
+#EXTINF:-1,OPINION SUR CINE
+https://live20.bozztv.com/giatv/giatv-opinionsurc/opinionsurc/chunks.m3u8
+#EXTINF:-1,TIGUERITOS TV
+https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
+#EXTINF:-1,RETROX
+https://lbgo.bozztv.com/ssh101/ssh101/retyroxtv/chunks.m3u8?lb_backend_hint=6
+#EXTINF:-1,MI TV
+https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
+#EXTINF:-1,WOW MOVIES
+https://live20.bozztv.com/giatv/giatv-wowmovies/wowmovies/playlist.m3u8
+#EXTINF:-1,TU CINE
+https://live20.bozztv.com/akamaissh101/ssh101/xiomoz/chunks.m3u8
+#EXTINF:-1,SONY CINE
+https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
+#EXTINF:-1,ENT CHANNEL
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
+#EXTINF:-1,ENT FAMILY
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
+#EXTINF:-1,ESTRELLAS DE ACCION
+https://jmp2.uk/plu-5e972a21ad709d00074195ba.m3u8
+#EXTINF:-1,MR BEAN
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8?ads_amagi_channel_id=975&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=comedy&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=217.216.126.176&ads_market=es&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=0&ads_rtv_content_id=6617&ads_rtv_content_language=en&ads_rtvid=271859&ads_streaming_id=e6aa0984-c91a-445e-909e-9755c77c3d31&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
+#EXTINF:-1,LOS SIMPSONS
+https://live20.bozztv.com/akamaissh101/ssh101/simptestnews/chunks.m3u8
+#EXTINF:-1,TALTAL 1
+https://183.bozztv.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/chunks.m3u8
+#EXTINF:-1,TALTAL 2
+https://183.bozztv.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/chunks.m3u8
+#EXTINF:-1,TALTAL 3
+https://183.bozztv.com/giatv/giatv-TALTALTVHD/TALTALTVHD/chunks.m3u8
+#EXTINF:-1,PITUFO TV
+https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-639ba57d3f4612cc150a5723/?X-Plex-Token=bviMHdGpMaEJZXJjqisr
+#EXTINF:-1,PITUFOS 2
+https://jmp2.uk/stvp-ESBD130000205
+#EXTINF:-1,CARTOON CLASSIC
+https://rpn.bozztv.com/gusa/gusa-cartoonclassics/tracks-v1a1/mono.m3u8
+#EXTINF:-1,SUPER TOONS
+https://d1swszxzumm47b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-og0iw9ikdkebc/feed/samsung/streams/SUPERTOONS_ES/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=ESBD5100001G0
+#EXTINF:-1,K-DRAMA +
+https://jmp2.uk/stvp-ESBD4100001DU
+#EXTINF:-1,SERIES K COMDIA ROMANTICA
+https://jmp2.uk/stvp-ES200041FT
+#EXTINF:-1,SERIES K DRAMA
+https://jmp2.uk/stvp-ES200040YF
+#EXTINF:-1,KPOP MIX AR
+https://cloud.tvomix.com/KPOPMIX/index.m3u8
+#EXTINF:-1,NEW KPOP
+https://jmp2.uk/stvp-ES1700005ME
+#EXTINF:-1,VEVO RETRO
+https://jmp2.uk/stvp-ESBD230000289
+#EXTINF:-1,THE COWBOY CHANNEL
+https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
+#EXTINF:-1,aladin 1x
+https://drive.usercontent.google.com/download?id=19N1T9TWc3966c6KxNHqYF6tgewc0UCiK&export=download&authuser=0&confirm=t&uuid=606e646a-082d-4978-913f-e3c4eb3c9bdf&at=AFYLz4NO8Bshk-Sxp3TfPbh0t1zW%3A1786723534729
+#EXTINF:-1, HANAORI
+https://streamtape.com/e/Kg9xZrZDqac0kp6/%5BAnimeOnlineNinja%5D_Hanaori-san_Still_Wants_to_Fight_in_the_Next_Life_01.mp4
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/tmc_00s.png" group-title=" Music",Total Music 2000S
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikitide.net/indietvwiki/e/e1/Totalmusic_Main_Logo.png" group-title=" Music",Total Music
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/tmc_dance.png" group-title=" Music",Total Music Dance
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/tmc_concerts.png" group-title=" Music",Total Music Concerts
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
