@@ -1,6 +1,18 @@
 #EXTM3U
 #PLAYLIST:Checked by CODECS.COM M3U Checker
 
+#EXTINF:-1 group-title="FUTBOL" tvg-logo="https://logowik.com/content/uploads/images/tnt-sports-premium4090.logowik.com.webp" group-title="",TNT SPORTS
+https://anden26.ddns.net/live/stream.m3u8
+#EXTINF:-1 group-title="FUTBOL",TNT SPORTS 2
+https://anden92.ddns.net/live/stream.m3u8
+#EXTINF:-1 group-title="FUTBOL",ESPN PREMIUM
+https://serviciosatv78.ddns.net/live/stream.m3u8
+#EXTINF:-1 group-title="FUTBOL",ESPN PREMIUM 2
+http://andtv10.ddns.net/live/stream.m3u8
+#EXTINF:-1 group-title="FUTBOL",PARTIDOS BOCA O RIVER
+https://anden92.ddns.net/live/stream.m3u
+
+
 #EXTINF:-1 group-title="RADIOS",FM TOTORAL
 https://radioinformaticarem.com.ar:8000/streamaac
 
