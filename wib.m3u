@@ -91,7 +91,7 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Osares10/ipmx/refs/heads/main/logos/Las%20Estrellas.png" group-title="MEXICO",Las Estrellas
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="MEXICO",Kanal D Drama
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="NOVELAS",Kanal D Drama
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
 
 #EXTINF:-1 group-title="MUSIC",KPOP MIX AR
@@ -718,10 +718,10 @@ https://movil.ejeserver.com/live/teledoradahd.m3u8
 #EXTINF:-1 tvg-logo="https://tele10.nayarit.gob.mx/wp-content/uploads/2024/05/LOGO-WEB.png" group-title="MEXICO",TELE10
 https://live.iplanay.gob.mx/hls/nayarittv.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_4f77437ba53c4b898edfddd58c96faa4~mv2.png/v1/fill/w_389,h_389,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20Tv%20Florencia.png" group-title="GUATEMALA",h_389,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20Tv%20Florencia.png' group-title='GUATEMALA',h_389,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20Tv%20Florencia.png' group-title='GUATEMALA',h_389,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20Tv%20Florencia.png'group-title='GUATEMALA',FLORENCIA
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_4f77437ba53c4b898edfddd58c96faa4~mv2.png/v1/fill/w_389,h_389,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20Tv%20Florencia.png" group-title="GUATEMALA",FLORENCIA
 https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_79bb351050ce4760941788c17a1fc501~mv2.png/v1/fill/w_744,h_746,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20Conosur.png" group-title="GUATEMALA",h_746,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20Conosur.png' group-title='GUATEMALA',h_746,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20Conosur.png' group-title='GUATEMALA',h_746,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20Conosur.png'group-title='GUATEMALA',CANAL 26
+#EXTINF:-1 group-title="GUATEMALA",CANAL 26
 https://cdn.streamhispanatv.net:3831/live/conosurlive.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrsl46SBPeskcXcgCtW-YSq9VWZs2TxGorzI9OQpOu4ZnftCQBWmFqLVxKMABA7indPfU&usqp=CAU" group-title="GUATEMALA",BARBE TV
@@ -1138,22 +1138,22 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dWA9y2J.png" group-title="MEXICO",1001 Noites (480p)
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" group-title="MEXICO",+MaisUm (720p)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" group-title="BRASIL",+MaisUm (720p)
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/qHwTWlz.png" group-title="MEXICO",Conecta Mais TV (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qHwTWlz.png" group-title="BRASIL",Conecta Mais TV (720p)
 https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png" group-title="MEXICO",Petlovers TV (720p)
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZFN1R4B.png" group-title="MEXICO",Rede NGT (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZFN1R4B.png" group-title="BRASIL",Rede NGT (1080p)
 https://isaocorp.cloudecast.com/ngt/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.tvmaispet.com.br/images/tvpet-logo.png" group-title="MEXICO",TV+Pet
+#EXTINF:-1 tvg-logo="https://www.tvmaispet.com.br/images/tvpet-logo.png" group-title="BRASIL",TV+Pet
 https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jl39ula.png" group-title="MEXICO",Araruna TV (614p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jl39ula.png" group-title="BRASIL",Araruna TV (614p)
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg" group-title="BRASIL",Canal UOL (1080p)
@@ -1426,7 +1426,7 @@ https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7i7GkSL.png" group-title="MEXICO",PSN (288p)
 https://srspsn.live/live/livestream.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Z52nEnH.png" group-title="MEXICO;Family",Estrella Games (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Z52nEnH.png" group-title="MEXICO",Estrella Games (1080p)
 https://estrella-games-oando.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="MEXICO",GikTVMX (720p)
@@ -1549,7 +1549,7 @@ https://vcp.myplaytv.com/canaldiplomatico/canaldiplomatico/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png" group-title="VENEZUELA",Canal Diplomatico
 https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
 
-#EXTINF:-1 tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2020/10/El-Garage-TV-en-VIVO-Online-1.png?resize=696%2C392&ssl=1" group-title="MEXICO",Garage TV (480p)
+#EXTINF:-1 tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2020/10/El-Garage-TV-en-VIVO-Online-1.png?resize=696%2C392&ssl=1" group-title="ARGENTINA",Garage TV (480p)
 https://stream1.sersat.com/hls/garagetv.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="MEXICO",AS3 Sport TV (1080p)
@@ -1807,7 +1807,7 @@ https://mgvchannel19-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="COSTA RICA",OPA TV
 https://5fc584f3f19c9.streamlock.net/genteopa/videogenteopa/chunklist_w1239892518.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/a889a5_d93a414ce0504f8ebbc4d2c04882a23d~mv2.png/v1/fill/w_440,h_440,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20telebrunca2-04.png" group-title="COSTA RICA",h_440,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20telebrunca2-04.png' group-title='COSTA RICA',h_440,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20telebrunca2-04.png'group-title='COSTA RICA',TELE BRUNCA
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/a889a5_d93a414ce0504f8ebbc4d2c04882a23d~mv2.png/v1/fill/w_440,h_440,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20telebrunca2-04.png" group-title="COSTA RICA",TELE BRUNCA
 https://59ef525c24caa.streamlock.net:443/telebrunca/telebrunca/chunklist_w1177696492.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.pngkey.com/png/detail/816-8164472_nicoya-tv.png" group-title="COSTA RICA",NICOYA TV
@@ -2668,19 +2668,6 @@ https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a9E0DTY.jpeg" group-title="VENEZUELA",LGD Television (720p)
 https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="FUTBOL",ESPN 3 Latin America (1080p)
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="FUTBOL",ESPN 4 Latin America (1080p)
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="FUTBOL",ESPN 5 Latin America (1080p)
-
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="FUTBOL",ESPN 6 Latin America (1080p)
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" group-title="FUTBOL",ESPN 7 Latin America (1080p)
 
 
 #EXTINF:-1 tvg-logo="https://w1.pngwing.com/pngs/439/482/png-transparent-india-design-television-brics-television-channel-television-show-film-cable-television-russia.png" group-title="MEXICO",TV BRICS HD (1080p)
@@ -3022,7 +3009,7 @@ https://video2.lhdserver.es/siscomtv/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BOqtK0a.png" group-title="PERU",Sullana TV (1080p)
 https://mundial.cpustream.com:8081/sullanatv/video.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Ug6XNIU.png" group-title="General",Telecolor Yurimaguas (720p) [Not 24/7]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Ug6XNIU.png" group-title="PERU",Telecolor Yurimaguas (720p) [Not 24/7]
 https://live.obslivestream.com/telecolormux/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LcZ2Hhd.jpeg" group-title="PERU",Tevesur (720p)
@@ -3151,14 +3138,6 @@ https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GkSoxhx.png" group-title="PERU",Viva TV Yurimaguas (720p)
 https://live.obslivestream.com/vivatv/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="FUTBOL",ESPN 4 Latin America (1080p)
-https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="FUTBOL",ESPN 6 Latin America (1080p)
-https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="FUTBOL",ESPN Latin America (1080p)
-https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SuVO9T7.png" group-title="PERU",Monterrico TV
 https://h.jcp.live.opencaster.com/play_src/index.m3u8
