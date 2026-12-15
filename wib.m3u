@@ -233,7 +233,7 @@ https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://apn.lapampa.gob.ar/images/noticias/62ab393d701fd.jpg" group-title="ARGENTINA",TELEVISIÓN PÚBLICA
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/b57Q9kcL/images-62.png" group-title="PELIS",UNIVERSO
+#EXTINF:-1 tvg-logo="https://i.ibb.co/b57Q9kcL/images-62.png" group-title="RETRO",UNIVERSO
 https://183.giatvcdn.com/giatv/giatv-universotv/universotv/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LdrsZvxF/1792809364673.jpg" group-title="ARGENTINA",DIARIO PLUS
