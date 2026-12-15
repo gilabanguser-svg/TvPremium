@@ -2,15 +2,15 @@
 #PLAYLIST:Wib_online_sindup05-12-26
 # Built with the CODECS.COM Playlist Builder
 
-#EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/tnt-sports-premium4090.logowik.com.webp" group-title="",TNT SPORTS
+#EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/tnt-sports-premium4090.logowik.com.webp" group-title="FUTBOL",TNT SPORTS
 https://anden26.ddns.net/live/stream.m3u8
-#EXTINF:-1,TNT SPORTS 2
+#EXTINF:-1 group-title="FUTBOL",TNT SPORTS 2
 https://anden92.ddns.net/live/stream.m3u8
-#EXTINF:-1,ESPN PREMIUM
+#EXTINF:-1 group-title="FUTBOL",ESPN PREMIUM
 https://serviciosatv78.ddns.net/live/stream.m3u8
-#EXTINF:-1,ESPN PREMIUM 2
+#EXTINF:-1 group-title="FUTBOL",ESPN PREMIUM 2
 http://andtv10.ddns.net/live/stream.m3u8
-#EXTINF:-1,PARTIDOS BOCA O RIVER
+#EXTINF:-1 group-title="FUTBOL",PARTIDOS BOCA O RIVER
 https://anden92.ddns.net/live/stream.m3u8
 
 
