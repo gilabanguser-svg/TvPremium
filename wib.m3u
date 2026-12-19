@@ -36,6 +36,9 @@ http://45.171.64.30:6060/play/a039/index.m3u8
 http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Logo.png" group-title="CINE PREMIER",CINE ROMANTICO
+https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
+
 #EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Logo.png" group-title="CINE PREMIER",SPACE
 http://45.228.234.62:8000/play/a06x/index.m3u8
 #EXTINF:-1 tvg-logo="https://govel.com.ar/logos-canales/l12.png" group-title="CINE PREMIER",RCN MAS
