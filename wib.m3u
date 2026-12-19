@@ -13,6 +13,10 @@ http://andtv10.ddns.net/live/stream.m3u8
 https://anden92.ddns.net/live/stream.m3u
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7dWzzZ99/Telefe-nuevo-logo.png" group-title="ARGENTINA",TELEFE
+http://190.108.83.69:8000/play/a08l/index.m3u8
+
+
 #EXTINF:-1 group-title="RADIOS",FM TOTORAL
 https://radioinformaticarem.com.ar:8000/streamaac
 
