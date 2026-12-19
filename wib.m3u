@@ -3527,19 +3527,19 @@ https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6e/Canal_Panico_HD.png/revision/latest?cb=20161218051240" group-title="CINE TERROR",PÁNICO HD
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6e/Canal_Panico_HD.png/revision/latest?cb=20161218051240" group-title="PELIS",PÁNICO HD
 http://181.78.78.66:8000/play/a0g1
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5W3zFc2h/1797591846147.png" group-title="CINE TERROR",MOVIE TERROR
-https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Gvn63nhR/Animotion-Media-Group-516.png" group-title="CINE FMH",FMH ANIMOTION
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Gvn63nhR/Animotion-Media-Group-516.png" group-title="PELIS",FMH ANIMOTION
 http://181.78.21.171:8000/play/a099/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mV0WFTfv/logo-kizzi.png" group-title="CINE FMH",FMH KIZZI
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mV0WFTfv/logo-kizzi.png" group-title="PELIS",FMH KIZZI
 http://181.78.21.171:8000/play/a09d/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_5SWgu8sXFUNWQ3La5CDUbHGTTwpS6aRPfHuRFmAnhB5O-6xZNNGIMNdx&s=10" group-title="CINE FMH",FMH RE WIND
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_5SWgu8sXFUNWQ3La5CDUbHGTTwpS6aRPfHuRFmAnhB5O-6xZNNGIMNdx&s=10" group-title="PELIS",FMH RE WIND
 http://181.79.92.47:18000/play/a01n/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/twshk06b/logo-flashback-1-1.png" group-title="CINE FMH",FMH FLASHBACK
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twshk06b/logo-flashback-1-1.png" group-title="PELIS",FMH FLASHBACK
 http://201.186.41.99:8001/play/a06m/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/xSvcz9TS/images-7-1-3.png" group-title="CINE FMH",FMH FAR WEST
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xSvcz9TS/images-7-1-3.png" group-title="PELIS",FMH FAR WEST
 http://201.186.41.99:8001/play/a06l/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ee/BeIN_Sports_Xtra_en_Espanol.webp/revision/latest?cb=20240923145223" group-title="PACK FUTBOL",BEIN SPORT XTRA Ñ
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
