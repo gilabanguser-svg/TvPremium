@@ -125,7 +125,8 @@ https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 
 #EXTINF:-1 group-title="RETRO",MI TV
 https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
-
+#EXTINF:-1 group-title="PELIS",ENT FAMILY
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-classic.webp" group-title="PELIS",ENT CLASSICS
 https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
@@ -151,8 +152,7 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 group-title="PELIS",ENT CHANNEL
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="PELIS",ENT FAMILY
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
+
 
 
 
