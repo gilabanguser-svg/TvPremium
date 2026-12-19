@@ -81,6 +81,9 @@ https://srv10.streamingradio.ar/8396/stream
 #EXTINF:-1 group-title="RADIOS",MAGIC KIDS TV RADIO
 https://backend.anii.io/api/a/argentina.republicahosting.com:8197/stream
 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/nickelodeon4/images/3/3b/Tooncast_Logo.webp/revision/latest/scale-to-width-down/1200?cb=20220328155211" group-title="RETRO",TOONCAST
+http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
+
 #EXTINF:-1 group-title="RETRO",MAGICTV 2
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 
