@@ -126,6 +126,10 @@ https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 #EXTINF:-1 group-title="RETRO",MI TV
 https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
 
+
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-classic.webp" group-title="PELIS",ENT CLASSICS
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/nszz9RHZ/realistic-neon-lights-background-23-2148903052-3.png" group-title="PELIS",ENT MOVIES
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
