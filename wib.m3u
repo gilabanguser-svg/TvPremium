@@ -184,7 +184,17 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks
 
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HfhQPnpF/fmhfamily.png" group-title="PELIS",FMH FAMILY
+http://190.60.39.220:8000/play/a01v/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4wbfNG0f/0fc5035ad5eb-640-360.png" group-title="PELIS",FMH KIDS
+http://190.60.39.220:8000/play/a01w/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XfzD48vG/logo-atlas.png" group-title="PELIS",FMH ATLAS
+http://190.60.39.220:8000/play/a01u/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9SqTpH1/5480b3cd5d79-640-360.png" group-title="PELIS",FMH MOVIES
+http://45.186.254.75:8000/play/a07j/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Gvn63nhR/Animotion-Media-Group-516.png" group-title="PELIS",FMH ANIMOTION
 http://181.78.21.171:8000/play/a099/index.m3u8
