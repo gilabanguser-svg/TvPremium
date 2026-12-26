@@ -46,6 +46,10 @@ https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_ch
 http://45.228.234.62:8000/play/a06x/index.m3u8
 #EXTINF:-1 tvg-logo="https://govel.com.ar/logos-canales/l12.png" group-title="CINE PREMIER",RCN MAS
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sdF4fJkn/RCN-Novelas-logo-2019-1.png" group-title="NOVELAS",RCN NOVELAS
+http://181.78.8.199:8000/play/a0a7/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bMKLvz61/cinemax-logo-png-seeklogo-302185.png" group-title="CINE PREMIER",CINEMAX
 http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.ibb.co/NdsTK8fK/TNT-Logo-2016-svg.png" group-title="CINE PREMIER",TNT
