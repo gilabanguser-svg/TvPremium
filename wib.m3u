@@ -390,10 +390,10 @@ https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
 #EXTINF:-1 tvg-id="PowerHD.ar@SD" group-title="ARGENTINA",PowerHD (720p)
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
 
-#EXTINF:-1 tvg-id="Primired.ar@HD" group-title="ARGENTINA",Primired (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="Primired.ar@HD" group-title="RETRO",Primired (1080p) [Not 24/7]
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 
-#EXTINF:-1 tvg-id="Primired.ar@HD" group-title="ARGENTINA",Primired (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="Primired.ar@HD" group-title="RETRO",Primired (1080p) [Not 24/7]
 https://cdn.kift.live/webtv/Primired/index.m3u8
 
 #EXTINF:-1 tvg-id="QuanticaTV.ar@SD" group-title="ARGENTINA",Quantica TV
