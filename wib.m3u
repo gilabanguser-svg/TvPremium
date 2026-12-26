@@ -15,8 +15,26 @@ https://anden92.ddns.net/live/stream.m3u
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7dWzzZ99/Telefe-nuevo-logo.png" group-title="ARGENTINA",TELEFE
 http://190.108.83.69:8000/play/a08l/index.m3u8
+
+
+#EXTINF:-1 tvg-id="ElTrece.ar@SD" group-title="ARGENTINA",El Trece (1080p)
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Logo.png" group-title="ARGENTINA",AMERICA TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+
+
+#EXTINF:-1 tvg-id="ElGourmet.ar@South" group-title="ARGENTINA",El Gourmet South (1080p)
+https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="EuropaEuropa.ar@SD" group-title="ARGENTINA",Europa Europa (1080p)
+https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar@SD" group-title="ARGENTINA",Garage TV Latin America
+https://stream1.sersat.com/hls/garagetv.m3u8
 
 
 
@@ -264,17 +282,7 @@ https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 #EXTINF:-1 tvg-id="EcoTV.ar@SD" group-title="ARGENTINA",Eco TV (1080p)
 https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ElGourmet.ar@South" group-title="ARGENTINA",El Gourmet South (1080p)
-https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="ElTrece.ar@SD" group-title="ARGENTINA",El Trece (1080p)
-https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-
-#EXTINF:-1 tvg-id="EuropaEuropa.ar@SD" group-title="ARGENTINA",Europa Europa (1080p)
-https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar@SD" group-title="ARGENTINA",Garage TV Latin America
-https://stream1.sersat.com/hls/garagetv.m3u8
 
 #EXTINF:-1 tvg-id="ItelTVCanal2.ar@SD" group-title="ARGENTINA",Itel TV Canal 2
 https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
