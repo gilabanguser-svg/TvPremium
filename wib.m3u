@@ -81,7 +81,8 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 
 
-
+#EXTINF:-1 tvg-id="Canal26.ar@SD" group-title="ARGENTINA",Canal 26 (1080p)
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-id="A24.ar@SD" group-title="ARGENTINA",A24 (720p)
 https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
 
@@ -246,8 +247,7 @@ https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal22.ar@SD" group-title="ARGENTINA",Canal 22 (1080p)
 https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 
-#EXTINF:-1 tvg-id="Canal26.ar@SD" group-title="ARGENTINA",Canal 26 (1080p)
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+
 
 #EXTINF:-1 tvg-id="Canal50Morteros.ar@SD" group-title="ARGENTINA",Canal 50 Morteros
 https://online.coopmorteros.coop/canal50/vivo.m3u8
