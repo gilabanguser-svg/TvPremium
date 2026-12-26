@@ -11,18 +11,43 @@ https://serviciosatv78.ddns.net/live/stream.m3u8
 http://andtv10.ddns.net/live/stream.m3u8
 #EXTINF:-1 group-title="FUTBOL",PARTIDOS BOCA O RIVER
 https://anden92.ddns.net/live/stream.m3u
-
+#EXTINF:-1 tvg-id="TyCSports.ar@SD" group-title="FUTBOL",TyC Sports (1080p)
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7dWzzZ99/Telefe-nuevo-logo.png" group-title="ARGENTINA",TELEFE
 http://190.108.83.69:8000/play/a08l/index.m3u8
+#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" group-title="ARGENTINA",Telefe Salta (720p)
+https://canal11saltatv.unpocodeawita.workers.dev
+
+#EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" group-title="ARGENTINA",Telefe Tucuman (1080p)
+https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
+
+
 
 
 #EXTINF:-1 tvg-id="ElTrece.ar@SD" group-title="ARGENTINA",El Trece (1080p)
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-
+#EXTINF:-1 tvg-id="Canal9Link.ar@SD" group-title="ARGENTINA",Canal 9 Link (720p)
+https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Logo.png" group-title="ARGENTINA",AMERICA TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+
+
+
+#EXTINF:-1 tvg-id="TVPublicaFueguina.ar@SD" group-title="ARGENTINA",TV Publica Fueguina (1080p)
+https://nd106.republicaservers.com/hls/c8094/index.m3u8
+
+#EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar@SD" group-title="ARGENTINA",TV Publica Marcos Paz (720p)
+https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
+
+
+
+#EXTINF:-1 tvg-id="NETTV.ar@SD" group-title="ARGENTINA",NET TV (720p)
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NETTV.ar@SD" group-title="ARGENTINA",NET TV (720p)
+https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="ElGourmet.ar@South" group-title="ARGENTINA",El Gourmet South (1080p)
@@ -47,6 +72,21 @@ https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m
 
 #EXTINF:-1 tvg-id="A24.ar@SD" group-title="ARGENTINA",A24 (720p)
 https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="Telemax.ar@SD" group-title="ARGENTINA",Telemax (1080p)
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+
+
+#EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" group-title="ARGENTINA",Argentinísima Satelital (540p)
+https://stream1.sersat.com/hls/argentinisima.m3u8
+
+
+#EXTINF:-1 tvg-id="BayresTV.ar@SD" group-title="ARGENTINA",Bayres TV (720p)
+https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-id="TyCSports.ar@SD" group-title="ARGENTINA",TyC Sports (1080p)
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 
 
 
@@ -73,14 +113,12 @@ https://tv.alterna.ar/web/live.m3u8
 
 
 
-#EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" group-title="ARGENTINA",Argentinísima Satelital (540p)
-https://stream1.sersat.com/hls/argentinisima.m3u8
+
 
 #EXTINF:-1 tvg-id="AzaharesRadiovisualMultimedia.ar@SD" group-title="ARGENTINA",Azahares Radio Multimedia (720p)
 https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BayresTV.ar@SD" group-title="ARGENTINA",Bayres TV (720p)
-https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="BeatsRadio.ar@SD" group-title="ARGENTINA",Beats Radio (480p)
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
@@ -166,8 +204,7 @@ https://k-fra32.x10.network/Clrs/test/hls/1158394/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal8MardelPlata.ar@SD" group-title="ARGENTINA",Canal 8 Mar del Plata (720p) [Not 24/7]
 https://canal8mdq.unpocodeawita.workers.dev
 
-#EXTINF:-1 tvg-id="Canal9Link.ar@SD" group-title="ARGENTINA",Canal 9 Link (720p)
-https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="Canal9RioCuarto.ar@SD" group-title="ARGENTINA",Canal 9 Rio Cuarto (1080p)
 https://tv.streamcasthd.com:3249/live/canal9riocuartolive.m3u8
@@ -296,7 +333,7 @@ https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
 #EXTINF:-1 tvg-id="KpopMix.ar@SD" group-title="ARGENTINA",Kpop Mix (720p)
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
 
-#EXTINF:-1 tvg-id="La100.ar@SD" group-title="ARGENTINA",La 100 (1080p)
+#EXTINF:-1 tvg-id="La100.ar@SD" group-title="RADIOS TV",La 100 (1080p)
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 
 #EXTINF:-1 tvg-id="LAMIL35TV.ar@SD" group-title="ARGENTINA",LAMIL35 TV (720p)
@@ -326,11 +363,7 @@ https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 #EXTINF:-1 tvg-id="NeoxTV.ar@SD" group-title="ARGENTINA",Neox TV [Not 24/7]
 https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
 
-#EXTINF:-1 tvg-id="NETTV.ar@SD" group-title="ARGENTINA",NET TV (720p)
-https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NETTV.ar@SD" group-title="ARGENTINA",NET TV (720p)
-https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NGFederal.ar@SD" group-title="ARGENTINA",NG Federal (720p)
 https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8
@@ -392,14 +425,9 @@ https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 #EXTINF:-1 tvg-id="TelePosadas.ar@SD" group-title="ARGENTINA",Tele Posadas SD (576p) [Not 24/7]
 https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" group-title="ARGENTINA",Telefe Salta (720p)
-https://canal11saltatv.unpocodeawita.workers.dev
 
-#EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" group-title="ARGENTINA",Telefe Tucuman (1080p)
-https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 
-#EXTINF:-1 tvg-id="Telemax.ar@SD" group-title="ARGENTINA",Telemax (1080p)
-https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+
 
 #EXTINF:-1 tvg-id="Telesol.ar@SD" group-title="ARGENTINA",Telesol (1080p)
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
@@ -410,14 +438,9 @@ https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
 #EXTINF:-1 tvg-id="TVManaArgentina.ar@SD" group-title="ARGENTINA",TV Maná Argentina (576p) [Not 24/7]
 https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVPublicaFueguina.ar@SD" group-title="ARGENTINA",TV Publica Fueguina (1080p)
-https://nd106.republicaservers.com/hls/c8094/index.m3u8
 
-#EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar@SD" group-title="ARGENTINA",TV Publica Marcos Paz (720p)
-https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
 
-#EXTINF:-1 tvg-id="TyCSports.ar@SD" group-title="ARGENTINA",TyC Sports (1080p)
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="UnifeTV.ar@SD" group-title="ARGENTINA",Unife TV (720p)
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
