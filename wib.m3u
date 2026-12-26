@@ -37,6 +37,10 @@ https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlis
 
 #EXTINF:-1 tvg-id="ElTrece.ar@SD" group-title="ARGENTINA",El Trece (1080p)
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1 tvg-id="Canal10MardelPlata.ar@SD" group-title="ARGENTINA",Canal 10 Mar del Plata
+https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true
+
+
 #EXTINF:-1 tvg-id="Canal9Link.ar@SD" group-title="ARGENTINA",Canal 9 Link (720p)
 https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 
@@ -219,8 +223,7 @@ https://tv.streamcasthd.com:3249/live/canal9riocuartolive.m3u8
 #EXTINF:-1 tvg-id="Canal10Goya.ar@SD" group-title="ARGENTINA",Canal 10 Goya (1080p)
 https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
 
-#EXTINF:-1 tvg-id="Canal10MardelPlata.ar@SD" group-title="ARGENTINA",Canal 10 Mar del Plata
-https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true
+
 
 #EXTINF:-1 tvg-id="Canal11delaCosta.ar@SD" group-title="ARGENTINA",Canal 11 de la Costa (1080p)
 https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
