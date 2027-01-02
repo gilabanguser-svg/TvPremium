@@ -1058,7 +1058,11 @@ https://redirector.dps.live/hls/13viajes/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1622" tvg-name="Dodo TV" tvg-logo="https://cdn.m3u.cl/logo/1622_Dodo_TV.png" group-title="CHILE", Dodo TV | CL
 https://streamthree.cloudhostservers.com:3008/stream/play.m3u8?PlaylistM3UCL
 
+#EXTINF:-1 tvg-id="349" tvg-name="Supersonika TV" tvg-logo="https://cdn.m3u.cl/logo/349_Supersonika_TV.png" group-title="CHILE", Supersonika TV | CL
+https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8?PlaylistM3UCL
 
+#EXTINF:-1 tvg-id="1609" tvg-name="Red Vision Television" tvg-logo="https://cdn.m3u.cl/logo/1609_Red_Vision_Television.png" group-title="CHILE", Red Vision Television | CL
+https://tls-cl.cdnz.cl/livertv/live/playlist.m3u8?PlaylistM3UCL
 
 
 
