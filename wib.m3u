@@ -1021,6 +1021,19 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211970/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2h10YYLlxQLHJuQ52hKufJS--nnd0X1RfWg&s" group-title="CHILE",TVN3
 https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
 
+#EXTINF:-1 tvg-id="790" tvg-name="La Red" tvg-logo="https://cdn.m3u.cl/logo/790_La_Red.png" group-title="CHILE", La Red ✪ | CL
+https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8?PlaylistM3UCL
+
+
+
+
+#EXTINF:-1 tvg-id="1622" tvg-name="Dodo TV" tvg-logo="https://cdn.m3u.cl/logo/1622_Dodo_TV.png" group-title="CHILE", Dodo TV | CL
+https://streamthree.cloudhostservers.com:3008/stream/play.m3u8?PlaylistM3UCL
+
+
+
+
+
 #EXTINF:-1 tvg-logo="https://www.graciatv.com/wp-content/uploads/2024/01/LOGO-FINAL.png" group-title="CHILE",GRACIA TV
 https://v4.tustreaming.cl/graciatv/index.m3u8?MonteGrandePlay
 
